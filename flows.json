@@ -1,0 +1,22 @@
+[
+    {
+        "id": "0e45afe8510ad860",
+        "type": "function",
+        "z": "309d2e0254362451",
+        "name": "function 10",
+        "func": "msg.payload = {\n    \"active_warnings\": {\n        \"$elemMatch\": {\n            \"code\": { \"$gt\": 500 },\n            \"severity\": \"critical\"\n        }\n    }\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 340,
+        "y": 1060,
+        "wires": [
+            [
+                "8bc0ae2f30716cf1"
+            ]
+        ]
+    }
+]
